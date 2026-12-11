@@ -3,8 +3,6 @@
 node_modules/
 
 
-.env
-.env.*
 !.env.example
 
 
@@ -28,9 +26,9 @@ Thumbs.db
 Desktop.ini
 
 
-.vscode/
 .idea/
 
 
 *.tmp
 *.swp
+config.bat
