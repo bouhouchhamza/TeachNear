@@ -1,0 +1,119 @@
+
+/* Main Layout */
+.client-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  background: #f5f7fb;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.client-sidebar {
+  min-height: 100vh;
+  padding: 28px 20px;
+  background: #172554;
+  color: white;
+}
+
+.client-brand {
+  padding: 10px 14px 35px;
+  font-size: 23px;
+  letter-spacing: 0.5px;
+}
+
+.client-sidebar nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.client-sidebar nav li {
+  margin-bottom: 8px;
+}
+
+.client-sidebar nav a {
+  display: block;
+  padding: 13px 15px;
+  border-radius: 9px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.client-sidebar nav a:hover {
+  background: #263b6c;
+  color: white;
+}
+
+/* Main Content */
+.client-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.client-header {
+  min-height: 78px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.client-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #172554;
+}
+
+/* Page Content */
+.client-content {
+  flex: 1;
+  padding: 32px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .client-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .client-sidebar {
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .client-brand {
+    padding: 10px 10px 18px;
+  }
+
+  .client-sidebar nav ul {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+  }
+
+  .client-sidebar nav li {
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  .client-sidebar nav a {
+    padding: 10px 12px;
+  }
+
+  .client-header {
+    min-height: 65px;
+    padding: 0 18px;
+  }
+
+  .client-content {
+    padding: 20px 15px;
+  }
+}
