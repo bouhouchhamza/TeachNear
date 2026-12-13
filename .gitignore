@@ -32,3 +32,6 @@ Desktop.ini
 *.tmp
 *.swp
 config.bat
+
+# Environment variables
+!.env.example
