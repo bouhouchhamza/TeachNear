@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node init && node server.js",
     "dev": "node init && nodemon server.js",
-    "test": "mocha \"src/tests/**/*.test.js\""
+    "test": "mocha \"src/tests/**/*.test.js\"",
+    "seed:demo": "node src/seeds/seed-demo.js"
   },
   "keywords": [],
   "author": "",
