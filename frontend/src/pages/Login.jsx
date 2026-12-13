@@ -28,36 +28,50 @@ export default function Login() {
     }
   }
   return (
-    <div>
-      <h1>TeachNear</h1>
-      {error && <p>{error}</p>}
-      <form onSubmit={handelSubmit}>
-        <div>
-          <label htmlFor="email">Email</label>
-          <input
-            type="email"
-            name="email"
-            value={email}
-            id="email"
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="entre your Email"
-          />
-        </div>
-        <div>
-          <label htmlFor="password">Password</label>
-          <input
-            type="password"
-            name="password"
-            id="password"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            placeholder="entre your Password"
-          />
-        </div>
-        <button type="submit" disabled={loading}>
-          {loading ? "loading..." : "login"}
-        </button>
-      </form>
-    </div>
+    <main className="login-page">
+      <section className="login-card">
+        <p className="eyebrow">GEOASSIST</p>
+        <h1>Welcome back</h1>
+        <p className="login-description">
+          Sign in to manage your technical interventions.
+        </p>
+        {error && (
+          <p className="form-error" role="alert">
+            {error}
+          </p>
+        )}
+        <form onSubmit={handelSubmit}>
+          <div>
+            <label htmlFor="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              value={email}
+              id="email"
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@example.com"
+              autoComplete="email"
+              required
+            />
+          </div>
+          <div>
+            <label htmlFor="password">Password</label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              placeholder="Enter your password"
+              autoComplete="current-password"
+              required
+            />
+          </div>
+          <button type="submit" disabled={loading}>
+            {loading ? "Signing in..." : "Sign in"}
+          </button>
+        </form>
+      </section>
+    </main>
   );
 }
